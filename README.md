@@ -1,7 +1,7 @@
 # DeepHRF
 
 <div align="center">
-<img src="https://github.com/Xiaqiong-Fan/PCELM-ELM/blob/main/workflow.jpg" width=603 />
+<img src="https://github.com/Xiaqiong-Fan/DeepHRF/blob/main/figure%201.jpg" width=603 />
 </div>
 
 
